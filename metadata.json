@@ -1,0 +1,6 @@
+{
+  "name": "Эльдория 3D",
+  "description": "Бескрайний реалистичный 3D фэнтези-мир с прогулкой от первого лица, полётами на драконе, сменой времени суток, погодой и рунными маяками.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
